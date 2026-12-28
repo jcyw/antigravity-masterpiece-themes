@@ -1,0 +1,11 @@
+# Raw high-resolution source scans (kept local, excluded from GitHub release)
+pic.jpg
+pic1.jpg
+pic2.jpg
+pic3.jpg
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+*.log
+__pycache__/

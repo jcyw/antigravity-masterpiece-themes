@@ -1,0 +1,57 @@
+{
+  "id": "starry-night-rhone",
+  "label": "Starry Night Rhône · 罗纳星夜",
+  "mode": "dark",
+  "seeds": {
+    "background": "#08111F",
+    "foreground": "#F2EFE6",
+    "primary": "#E6C36A",
+    "primaryForeground": "#0A1220",
+    "codeForeground": "#F0CF82",
+    "sidebar": "#0B1628D9",
+    "card": "#0F1E34D4",
+    "homeGlow": "#E6C36A34",
+    "border": "#8EB4E02E",
+    "cardBorder": "#E6C36A3D",
+    "link": "#82BDF0",
+    "success": "#7ECBA8",
+    "warning": "#F0CC78",
+    "error": "#E89894",
+    "sidebarStrong": "#091324F2",
+    "cardStrong": "#0D1B30F0",
+    "borderStrong": "#9CC0EB59",
+    "cardBorderStrong": "#F0D1846E"
+  },
+  "syntax": {
+    "comment": "#6D88A8",
+    "punctuation": "#96ADC9",
+    "operator": "#8BC0E8",
+    "keyword": "#82B8EC",
+    "function": "#F0CE7E",
+    "className": "#F5DFAA",
+    "string": "#8ACFB8",
+    "number": "#E8AA8E",
+    "constant": "#E8AA8E",
+    "property": "#9EC8ED",
+    "variable": "#EFECE2",
+    "attrName": "#E6C275",
+    "attrValue": "#8ACFB8",
+    "tag": "#82B8EC",
+    "builtin": "#8EC8EB",
+    "regex": "#E6B484",
+    "inserted": "#82CFAD",
+    "deleted": "#E89894"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/rhone-home.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/rhone-chat.webp",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "midnight-great-wave",
+  "label": "Midnight Great Wave · 浮世沧浪",
+  "mode": "dark",
+  "seeds": {
+    "background": "#091321",
+    "foreground": "#F4EFE4",
+    "primary": "#64A8E0",
+    "primaryForeground": "#07101C",
+    "codeForeground": "#E6C487",
+    "sidebar": "#0C1829D9",
+    "card": "#102036D4",
+    "homeGlow": "#64A8E038",
+    "border": "#88BCE82E",
+    "cardBorder": "#9AC8F040",
+    "link": "#7EC0F0",
+    "success": "#7ECBB7",
+    "warning": "#E8C584",
+    "error": "#E6958A",
+    "sidebarStrong": "#091423F2",
+    "cardStrong": "#0E1D32F0",
+    "borderStrong": "#9AC8F059",
+    "cardBorderStrong": "#AED5F773"
+  },
+  "syntax": {
+    "comment": "#6D8BA6",
+    "punctuation": "#97B0C7",
+    "operator": "#8CC2E6",
+    "keyword": "#73B4E6",
+    "function": "#E8C689",
+    "className": "#F2DCAC",
+    "string": "#8ED0C4",
+    "number": "#E6A396",
+    "constant": "#E6A396",
+    "property": "#9ACBE8",
+    "variable": "#F0EBE0",
+    "attrName": "#DFBD82",
+    "attrValue": "#8ED0C4",
+    "tag": "#73B4E6",
+    "builtin": "#82C4E8",
+    "regex": "#E3B28C",
+    "inserted": "#82CFBC",
+    "deleted": "#E6958A"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/wave-home.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/wave-chat.webp",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

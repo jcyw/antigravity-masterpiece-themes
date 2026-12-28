@@ -1,0 +1,57 @@
+{
+  "id": "10-observatory-star-trails",
+  "label": "Observatory Star Trails · 穹顶星轨",
+  "mode": "dark",
+  "seeds": {
+    "background": "#090F1A",
+    "foreground": "#F0F2F7",
+    "primary": "#7CB4F0",
+    "primaryForeground": "#070E18",
+    "codeForeground": "#F0C684",
+    "sidebar": "#0C1422D9",
+    "card": "#111C2ED4",
+    "homeGlow": "#7CB4F038",
+    "border": "#90B8E82E",
+    "cardBorder": "#A2C6F240",
+    "link": "#8CC4FA",
+    "success": "#7ECDA8",
+    "warning": "#F0C47C",
+    "error": "#E8949A",
+    "sidebarStrong": "#0A111DF2",
+    "cardStrong": "#0F1929F0",
+    "borderStrong": "#A2C6F259",
+    "cardBorderStrong": "#B6D4FA73"
+  },
+  "syntax": {
+    "comment": "#6E86A8",
+    "punctuation": "#96ABC7",
+    "operator": "#8EC2F0",
+    "keyword": "#82B8F2",
+    "function": "#F2CA86",
+    "className": "#F5DEB0",
+    "string": "#88D0B4",
+    "number": "#E8A49A",
+    "constant": "#E8A49A",
+    "property": "#9ECAF5",
+    "variable": "#EDF0F5",
+    "attrName": "#E6BE7C",
+    "attrValue": "#88D0B4",
+    "tag": "#82B8F2",
+    "builtin": "#8EC4F2",
+    "regex": "#E6B288",
+    "inserted": "#7ECDA8",
+    "deleted": "#E8949A"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/paintings/startrails-home.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/paintings/startrails-chat.webp",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

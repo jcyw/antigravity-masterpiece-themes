@@ -1,0 +1,57 @@
+{
+  "id": "06-birth-of-venus",
+  "label": "Birth of Venus · 维纳斯的诞生",
+  "mode": "dark",
+  "seeds": {
+    "background": "#101818",
+    "foreground": "#F5F0E8",
+    "primary": "#E5A9A6",
+    "primaryForeground": "#191010",
+    "codeForeground": "#E8CA94",
+    "sidebar": "#141F1FD9",
+    "card": "#1A2727D4",
+    "homeGlow": "#E5A9A634",
+    "border": "#A6CEC62E",
+    "cardBorder": "#B8DDD540",
+    "link": "#8AD0C8",
+    "success": "#8ECAA2",
+    "warning": "#E8CA8C",
+    "error": "#E89698",
+    "sidebarStrong": "#111A1AF2",
+    "cardStrong": "#172323F0",
+    "borderStrong": "#B8DDD559",
+    "cardBorderStrong": "#CBE8E173"
+  },
+  "syntax": {
+    "comment": "#7D9692",
+    "punctuation": "#A5BABA",
+    "operator": "#92CCC4",
+    "keyword": "#E8ACA8",
+    "function": "#ECD09A",
+    "className": "#F4E0B8",
+    "string": "#9AD0AE",
+    "number": "#E6B294",
+    "constant": "#E6B294",
+    "property": "#94D0CA",
+    "variable": "#F2EDE5",
+    "attrName": "#E0C48E",
+    "attrValue": "#9AD0AE",
+    "tag": "#E8ACA8",
+    "builtin": "#8ECAC6",
+    "regex": "#E4B49A",
+    "inserted": "#8ECAA2",
+    "deleted": "#E89698"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/paintings/venus-home.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/paintings/venus-chat.webp",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "carousel-10m",
+  "label": "Masterpiece Carousel (10 min) · 名画轮播 (10分钟)",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0A121B",
+    "foreground": "#F2EFE6",
+    "primary": "#72BCC4",
+    "primaryForeground": "#071219",
+    "codeForeground": "#E6C88A",
+    "sidebar": "#0D1723D9",
+    "card": "#111F2ED4",
+    "homeGlow": "#72BCC436",
+    "border": "#88C7D12E",
+    "cardBorder": "#9AD4DE40",
+    "link": "#85CDD8",
+    "success": "#82CCA2",
+    "warning": "#E8C684",
+    "error": "#E6989C",
+    "sidebarStrong": "#0A131EF2",
+    "cardStrong": "#0F1C2AF0",
+    "borderStrong": "#9AD4DE59",
+    "cardBorderStrong": "#AEDFE873"
+  },
+  "syntax": {
+    "comment": "#6F8EA3",
+    "punctuation": "#97B0C0",
+    "operator": "#8CC4D4",
+    "keyword": "#7EC4CE",
+    "function": "#E8C98E",
+    "className": "#F2DCAC",
+    "string": "#98D1B4",
+    "number": "#E6A8B2",
+    "constant": "#E6A8B2",
+    "property": "#A0CEE0",
+    "variable": "#EFECE3",
+    "attrName": "#DFBF86",
+    "attrValue": "#98D1B4",
+    "tag": "#7EC4CE",
+    "builtin": "#8CCAE0",
+    "regex": "#E3B48E",
+    "inserted": "#86CFA8",
+    "deleted": "#E6989C"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/carousel/carousel-10m-home.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/carousel/carousel-10m-chat.webp",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

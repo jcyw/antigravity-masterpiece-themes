@@ -1,0 +1,57 @@
+{
+  "id": "09-architects-dream",
+  "label": "Architect's Dream · 建筑师之梦",
+  "mode": "dark",
+  "seeds": {
+    "background": "#101614",
+    "foreground": "#F3F0E6",
+    "primary": "#8AC49A",
+    "primaryForeground": "#0B140E",
+    "codeForeground": "#E8CA8C",
+    "sidebar": "#141C1AD9",
+    "card": "#1A2421D4",
+    "homeGlow": "#8AC49A36",
+    "border": "#A4C8B42E",
+    "cardBorder": "#B6D8C440",
+    "link": "#84C6D8",
+    "success": "#88CE9C",
+    "warning": "#E8C884",
+    "error": "#E59690",
+    "sidebarStrong": "#111816F2",
+    "cardStrong": "#17201DF0",
+    "borderStrong": "#B6D8C459",
+    "cardBorderStrong": "#C8E6D473"
+  },
+  "syntax": {
+    "comment": "#7C948A",
+    "punctuation": "#A4B8B0",
+    "operator": "#8EC4D4",
+    "keyword": "#8EC99E",
+    "function": "#ECD092",
+    "className": "#F4E0B2",
+    "string": "#A2D4B0",
+    "number": "#E6A896",
+    "constant": "#E6A896",
+    "property": "#92C8DA",
+    "variable": "#F0EDE3",
+    "attrName": "#E0C286",
+    "attrValue": "#A2D4B0",
+    "tag": "#8EC99E",
+    "builtin": "#8AC4D6",
+    "regex": "#E4B68E",
+    "inserted": "#88CE9C",
+    "deleted": "#E59690"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/paintings/architect-home.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/paintings/architect-chat.webp",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

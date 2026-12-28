@@ -1,8 +1,5 @@
-# Raw high-resolution source scans (kept local, excluded from GitHub release)
-pic.jpg
-pic1.jpg
-pic2.jpg
-pic3.jpg
+# Local high-resolution raw source scans (not committed to GitHub)
+sources/
 
 # OS & editor junk
 .DS_Store

@@ -1,0 +1,57 @@
+{
+  "id": "05-school-of-athens",
+  "label": "School of Athens · 雅典学院",
+  "mode": "dark",
+  "seeds": {
+    "background": "#171310",
+    "foreground": "#F4EFE6",
+    "primary": "#DFB374",
+    "primaryForeground": "#17110B",
+    "codeForeground": "#E8C58E",
+    "sidebar": "#1D1814D9",
+    "card": "#251E19D4",
+    "homeGlow": "#DFB37434",
+    "border": "#DFC29B2E",
+    "cardBorder": "#E8CFA840",
+    "link": "#8AC0DE",
+    "success": "#93C998",
+    "warning": "#E8C17A",
+    "error": "#E59688",
+    "sidebarStrong": "#181411F2",
+    "cardStrong": "#211B16F0",
+    "borderStrong": "#E8CFA859",
+    "cardBorderStrong": "#F0DCB873"
+  },
+  "syntax": {
+    "comment": "#9A8B7C",
+    "punctuation": "#BBAE9F",
+    "operator": "#98C4DA",
+    "keyword": "#E2B478",
+    "function": "#F0CE96",
+    "className": "#F5DFB8",
+    "string": "#A2CE9E",
+    "number": "#E6A08E",
+    "constant": "#E6A08E",
+    "property": "#9AC4DC",
+    "variable": "#F1ECE3",
+    "attrName": "#DFBA82",
+    "attrValue": "#A2CE9E",
+    "tag": "#E2B478",
+    "builtin": "#8EC0DC",
+    "regex": "#E4B28A",
+    "inserted": "#93C998",
+    "deleted": "#E59688"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/paintings/athens-home.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/paintings/athens-chat.webp",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

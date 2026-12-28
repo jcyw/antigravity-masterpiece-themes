@@ -1,0 +1,57 @@
+{
+  "id": "08-rainy-street-boston",
+  "label": "Rainy Street Boston · 雨中波士顿",
+  "mode": "dark",
+  "seeds": {
+    "background": "#141418",
+    "foreground": "#F3F0EA",
+    "primary": "#D89E7E",
+    "primaryForeground": "#17110E",
+    "codeForeground": "#E8C894",
+    "sidebar": "#19191FD9",
+    "card": "#212128D4",
+    "homeGlow": "#D89E7E34",
+    "border": "#B8B8C82E",
+    "cardBorder": "#C8C8D840",
+    "link": "#92BFE0",
+    "success": "#8EC9A6",
+    "warning": "#E8C688",
+    "error": "#E6948E",
+    "sidebarStrong": "#15151AF2",
+    "cardStrong": "#1D1D24F0",
+    "borderStrong": "#C8C8D859",
+    "cardBorderStrong": "#D8D8E673"
+  },
+  "syntax": {
+    "comment": "#8A8B9C",
+    "punctuation": "#B0B1C0",
+    "operator": "#98C0DC",
+    "keyword": "#DFAA8A",
+    "function": "#ECCE98",
+    "className": "#F4DFB8",
+    "string": "#98CEA8",
+    "number": "#E6A29A",
+    "constant": "#E6A29A",
+    "property": "#9AC2DE",
+    "variable": "#F0EDE7",
+    "attrName": "#DFBE8A",
+    "attrValue": "#98CEA8",
+    "tag": "#DFAA8A",
+    "builtin": "#90BCDC",
+    "regex": "#E4B494",
+    "inserted": "#8EC9A6",
+    "deleted": "#E6948E"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/paintings/boston-home.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/paintings/boston-chat.webp",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

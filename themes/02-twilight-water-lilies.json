@@ -1,0 +1,57 @@
+{
+  "id": "02-twilight-water-lilies",
+  "label": "Twilight Water Lilies · 暮色睡莲",
+  "mode": "dark",
+  "seeds": {
+    "background": "#10101D",
+    "foreground": "#F3EFEA",
+    "primary": "#A69BE8",
+    "primaryForeground": "#0E0D1B",
+    "codeForeground": "#E6D298",
+    "sidebar": "#131323D9",
+    "card": "#18182BD4",
+    "homeGlow": "#A69BE836",
+    "border": "#B8AFE82E",
+    "cardBorder": "#C6BEF040",
+    "link": "#B3A8F0",
+    "success": "#8BC9A3",
+    "warning": "#E8CF8E",
+    "error": "#E899B0",
+    "sidebarStrong": "#10101EF2",
+    "cardStrong": "#161629F0",
+    "borderStrong": "#C6BEF059",
+    "cardBorderStrong": "#D4CEF773"
+  },
+  "syntax": {
+    "comment": "#7D80A3",
+    "punctuation": "#A5A7C2",
+    "operator": "#A9B8E6",
+    "keyword": "#B3A4EE",
+    "function": "#E8D39A",
+    "className": "#F2DFB6",
+    "string": "#9CD1AE",
+    "number": "#E8A6C4",
+    "constant": "#E8A6C4",
+    "property": "#A8C5E8",
+    "variable": "#EFEAE4",
+    "attrName": "#DEC792",
+    "attrValue": "#9CD1AE",
+    "tag": "#B3A4EE",
+    "builtin": "#9CBEE8",
+    "regex": "#E3B498",
+    "inserted": "#8FCFA6",
+    "deleted": "#E899B0"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/paintings/lilies-home.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/paintings/lilies-chat.webp",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "07-sierra-nevada-dawn",
+  "label": "Sierra Nevada Dawn · 内华达晨光",
+  "mode": "dark",
+  "seeds": {
+    "background": "#131210",
+    "foreground": "#F4EFE6",
+    "primary": "#E4B974",
+    "primaryForeground": "#16110B",
+    "codeForeground": "#EDD096",
+    "sidebar": "#181714D9",
+    "card": "#201E19D4",
+    "homeGlow": "#E4B97434",
+    "border": "#D8C5A42E",
+    "cardBorder": "#E4D2B240",
+    "link": "#8DC4D8",
+    "success": "#8FC99E",
+    "warning": "#ECC67E",
+    "error": "#E5968C",
+    "sidebarStrong": "#141311F2",
+    "cardStrong": "#1C1A16F0",
+    "borderStrong": "#E4D2B259",
+    "cardBorderStrong": "#EEDEC073"
+  },
+  "syntax": {
+    "comment": "#8F8A80",
+    "punctuation": "#B4AEA4",
+    "operator": "#98C4D4",
+    "keyword": "#E6BE7C",
+    "function": "#F2D69E",
+    "className": "#F5E2BC",
+    "string": "#9ACFA4",
+    "number": "#E6A68E",
+    "constant": "#E6A68E",
+    "property": "#9AC6D8",
+    "variable": "#F1ECE3",
+    "attrName": "#E0C088",
+    "attrValue": "#9ACFA4",
+    "tag": "#E6BE7C",
+    "builtin": "#8EC2D6",
+    "regex": "#E4B48C",
+    "inserted": "#8FC99E",
+    "deleted": "#E5968C"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/paintings/sierra-home.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/paintings/sierra-chat.webp",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

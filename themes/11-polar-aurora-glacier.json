@@ -1,0 +1,57 @@
+{
+  "id": "11-polar-aurora-glacier",
+  "label": "Polar Aurora Glacier · 极光冰原",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0A0D18",
+    "foreground": "#EEF4F6",
+    "primary": "#64D4A0",
+    "primaryForeground": "#06140E",
+    "codeForeground": "#7CD4F5",
+    "sidebar": "#0E1220D9",
+    "card": "#13192BD4",
+    "homeGlow": "#64D4A038",
+    "border": "#78D8B82E",
+    "cardBorder": "#8CE4C840",
+    "link": "#7CD4F5",
+    "success": "#6CD8A6",
+    "warning": "#EAD08A",
+    "error": "#E896A8",
+    "sidebarStrong": "#0B0F1BF2",
+    "cardStrong": "#101626F0",
+    "borderStrong": "#8CE4C859",
+    "cardBorderStrong": "#A2F0D873"
+  },
+  "syntax": {
+    "comment": "#7288A4",
+    "punctuation": "#98AEC4",
+    "operator": "#7ED4F0",
+    "keyword": "#6CD6A4",
+    "function": "#84D6F5",
+    "className": "#C6EBF8",
+    "string": "#9CE0B4",
+    "number": "#E2A6D8",
+    "constant": "#E2A6D8",
+    "property": "#8CE0D4",
+    "variable": "#ECF3F5",
+    "attrName": "#E6CE90",
+    "attrValue": "#9CE0B4",
+    "tag": "#6CD6A4",
+    "builtin": "#7ED2F2",
+    "regex": "#E6B49A",
+    "inserted": "#6CD8A6",
+    "deleted": "#E896A8"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/paintings/aurora-home.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/paintings/aurora-chat.webp",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

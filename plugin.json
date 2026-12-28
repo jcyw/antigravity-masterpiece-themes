@@ -1,4 +1,23 @@
 {
   "name": "antigravity-masterpiece-themes",
-  "description": "11 curated dark UI themes for Antigravity inspired by world masterpieces & nightscapes (Van Gogh, Monet, Hokusai, Raphael, Botticelli, Bierstadt, Hassam, Cole, Star Trails, Aurora) — plus 3 selectable-interval animated WebP carousels (10 min / 3 min / 30 sec)."
+  "displayName": "Antigravity Masterpiece Themes",
+  "version": "1.1.0",
+  "description": "11 curated dark UI themes for Antigravity inspired by world masterpieces & nightscapes (Van Gogh, Monet, Hokusai, Raphael, Botticelli, Bierstadt, Hassam, Cole, Star Trails, Aurora) — plus 3 selectable-interval animated WebP carousels (10 min / 3 min / 30 sec).",
+  "author": {
+    "name": "jcyw",
+    "url": "https://github.com/jcyw"
+  },
+  "homepage": "https://github.com/jcyw/antigravity-masterpiece-themes",
+  "repository": "https://github.com/jcyw/antigravity-masterpiece-themes",
+  "license": "MIT",
+  "keywords": [
+    "themes",
+    "dark-theme",
+    "wallpaper",
+    "art",
+    "painting",
+    "carousel",
+    "antigravity"
+  ],
+  "category": "Themes"
 }
